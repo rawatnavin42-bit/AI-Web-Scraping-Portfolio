@@ -1,0 +1,14 @@
+{
+    "source": "Company Contact Directory",
+    "total_emails": 3,
+    "emails": [
+        "rahul@teachindea.com",
+        "support@fastai.in",
+        "sales@globaldata.org"
+    ],
+    "phones": [
+        "9876543210",
+        "9123456789",
+        "8899776655"
+    ]
+}
